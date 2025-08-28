@@ -1,0 +1,2 @@
+# Sotsera.Db
+Database utilities
